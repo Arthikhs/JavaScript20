@@ -87,6 +87,7 @@ A comprehensive collection of JavaScript concepts, examples, and practice tasks 
 ### 7. `7fuction/` — Functions
 | File | Description |
 |------|-------------|
+| `.js` | Unnamed function practice |
 | `1fuction.js` | Function basics |
 | `2namedfuction.js` | Named functions |
 | `3anonymous.js` | Anonymous functions |
@@ -316,6 +317,7 @@ A comprehensive collection of JavaScript concepts, examples, and practice tasks 
 | File | Description |
 |------|-------------|
 | `1ondex.js` | JavaScript polyfills implementation |
+| `2nnode.js` | Node.js polyfills practice |
 
 ---
 
@@ -378,7 +380,7 @@ A comprehensive collection of JavaScript concepts, examples, and practice tasks 
 | 4 | DOM | 13 |
 | 5 | Promises | 6 |
 | 6 | Loops | 11 |
-| 7 | Functions | 27 |
+| 7 | Functions | 28 |
 | 8 | Strings | 2 |
 | 9 | Error Handling | 6 |
 | 10 | Objects | 12 |
@@ -389,7 +391,7 @@ A comprehensive collection of JavaScript concepts, examples, and practice tasks 
 | 15 | Tasks | 13 |
 | 16 | Mixed Topics | 10 |
 | 17 | Index Practice | 4 |
-| 18 | Polyfills | 1 |
+| 18 | Polyfills | 2 |
 | 19 | Data Types Advanced | 10 |
 | 20 | Variables & Scope | 1 |
 
